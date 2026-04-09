@@ -1,6 +1,6 @@
 # PostgrelSQL---notebook
 
-###🥇 Option A — Use VS Code locally (MOST COMMON)
+### 🥇 Option A — Use VS Code locally (MOST COMMON)
 Recommended if possible
 
 Install VS Code on your laptop
